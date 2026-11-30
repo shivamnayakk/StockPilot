@@ -1,0 +1,9 @@
+[project]
+name = "python-engineering-foundations"
+version = "0.1.0"
+description = "A collection of Python engineering exercises"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
