@@ -2,9 +2,8 @@
 
 
 def get_non_empty(prompt: str) -> str:
-    """Keep prompting until the user enters non-whitespace text."""
-    while True:
-        value = input(prompt).strip()
+
+    value = input(prompt).strip()
         try:
 
             if not value:
