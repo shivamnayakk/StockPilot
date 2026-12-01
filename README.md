@@ -1,8 +1,8 @@
 # Python Engineering Foundations
 
-A collection of Python exercises that build from basic input and conditionals
-to larger applications. Exercises 1–3 are implemented; exercises 4–20 are
-scaffolded for future work.
+A completed collection of five Python exercises covering input validation,
+conditionals, arithmetic, and temperature conversion. The project scope ends
+at exercise 5; later exercises are not part of this repository.
 
 ## Getting started
 
@@ -22,23 +22,10 @@ python -m exercises.exercise_01_personal_information.app
 
 ## Exercises
 
-1. Personal information
-2. Even or odd
-3. Number classifier
-4. Calculator
-5. Temperature converter
-6. Password validator
-7. Palindrome checker
-8. Number guessing game
-9. Student management
-10. Expense tracker
-11. Bank account system
-12. Contact management
-13. Todo application
-14. Employee management
-15. Inventory management
-16. CSV data processor
-17. Log analyzer
-18. API data fetcher
-19. Authentication system
-20. Python CLI application
+1. Personal information — `python -m exercises.exercise_01_personal_information.app`
+2. Even or odd — `python -m exercises.exercise_02_even_odd.app`
+3. Number classifier — `python -m exercises.exercise_03_number_classifier.app`
+4. Calculator — `python -m exercises.exercise_04_calculator.app`
+5. Temperature converter — `python -m exercises.exercise_05_temperature_converter.app`
+
+Run the test suite with `python -m pytest`.

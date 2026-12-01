@@ -1,25 +1,15 @@
 """Classify a number as positive, negative, or zero."""
 
 def get_integer() -> int:
-
-    """ Check the input """
-
+    """Prompt until the user enters a valid integer."""
     while True:
-
-        value = int(input("Enter the number - :"))
-
-        try :
-
+        value = input("Enter the number: ").strip()
+        try:
             if not value:
-
-                return "Value cannot be empty"
-
-            number = int(value)
-            return number
-
-        except valueError:
-
-            print("Invalid input . Please enter a valid interger ")
+                raise ValueError("Input cannot be empty.")
+            return int(value)
+        except ValueError:
+            print("Invalid input. Please enter a valid integer.")
 
 
 def classify_number(number : int ) -> str:
@@ -31,16 +21,13 @@ def classify_number(number : int ) -> str:
 
 
     if number > 0:
-        return "POSSITIVE"
-
-    elif number < 0:
-        return "NEGATIVE"
-    
-    else:
-        return "ZERO"
+        return "positive"
+    if number < 0:
+        return "negative"
+    return "zero"
 
 
-def main() -> str:
+def main() -> None:
 
     """
     Run the possitie / negative application

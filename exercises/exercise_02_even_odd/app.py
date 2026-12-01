@@ -24,15 +24,19 @@ def get_integer() -> int:
             print("invalid input , PLEASE ENTER A VALID INTEGER")
     
 
-def check_even_odd(number : int) -> int:
+def is_even(number: int) -> bool:
+    """Return whether a number is divisible by two."""
+    return number % 2 == 0
+
+
+def check_even_odd(number: int) -> str:
 
     """ Check even or odd"""
 
-    if number % 2 == 0:
+    if is_even(number):
         return "Even"
 
-    else:
-        return "odd"
+    return "Odd"
 
 
 def main() -> None:
